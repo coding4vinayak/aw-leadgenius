@@ -21,7 +21,7 @@
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "@sentry/nextjs": "^11.8.0",
+    "@sentry/nextjs": "^11.21.0",
     "@slack/web-api": "^7.19.0",
     "bullmq": "^6.3.15",
     "ioredis": "^6.0.0",
